@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Datatables</title>
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner-page">
+  <h2>Data Mahasiswa</h2>
+  <table id="example" class="display">
+    <thead>
+      <tr>
+        <th>Nama</th>
+        <th>Kampus</th>
+        <th>Jurusan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Fatimah Salsabilah</td><td>Politeknik Negeri Sriwijaya</td><td>Manajemen Informatika</td></tr>
+      <tr><td>Aisyah</td><td>Politeknik Negeri Sriwijaya</td><td>Teknik Komputer</td></tr>
+      <tr><td>Andi</td><td>Politeknik Negeri Sriwijaya</td><td>Sistem Informasi</td></tr>
+      <tr><td>Budi Santoso</td><td>Universitas Sriwijaya</td><td>Teknik Informatika</td></tr>
+      <tr><td>Citra Lestari</td><td>Universitas Bina Darma</td><td>Sistem Informasi</td></tr>
+      <tr><td>Dewi Anggraini</td><td>Politeknik Negeri Sriwijaya</td><td>Akuntansi</td></tr>
+      <tr><td>Eko Prasetyo</td><td>Universitas Sriwijaya</td><td>Teknik Elektro</td></tr>
+      <tr><td>Fajar Hidayat</td><td>Politeknik Negeri Sriwijaya</td><td>Teknik Sipil</td></tr>
+      <tr><td>Gita Permata</td><td>Universitas PGRI Palembang</td><td>Pendidikan Matematika</td></tr>
+      <tr><td>Hendra Gunawan</td><td>Politeknik Negeri Sriwijaya</td><td>Mesin Otomotif</td></tr>
+      <tr><td>Indah Putri</td><td>Universitas Sriwijaya</td><td>Kedokteran</td></tr>
+      <tr><td>Joko Susilo</td><td>Universitas Tridinanti</td><td>Manajemen</td></tr>
+      <tr><td>Kartika Sari</td><td>Universitas Bina Darma</td><td>Ilmu Komputer</td></tr>
+    </tbody>
+  </table>
+
+  <script>
+    $(document).ready(function(){
+      $('#example').DataTable();
+    });
+  </script>
+</body>
+</html>

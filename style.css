@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.inner-page {
+  padding: 20px;
+}
+
+/* Profile */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #dc3545;
+  margin-bottom: 15px;
+}
+.profile-table {
+  margin-top: 10px;
+  border-collapse: collapse;
+}
+.profile-table td {
+  padding: 5px 10px;
+}
+.label {
+  font-weight: bold;
+}
+
+/* Study Table */
+.study-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.study-table th, .study-table td {
+  border: 1px solid #dc3545;
+  padding: 8px;
+  text-align: center;
+}
+.study-table th {
+  background-color: #f2dcdc;
+  color: #dc3545;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.gallery img {
+  width: 250px;
+  height: 160px;
+  border-radius: 10px;
+  border: 3px solid #dc3545;
+}
+.gallery figcaption {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* Login */
+.login-form {
+  max-width: 300px;
+  margin: auto;
+  text-align: left;
+}
+.login-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+.login-form button:hover {
+  background-color: #a71d2a;
+}
+/* Carousel Image */
+.carousel-item img {
+  height: 300px;     
+  object-fit: cover; /
+}
